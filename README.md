@@ -103,3 +103,7 @@ To reproduce the analysis, obtain the original Excel dataset from the World Happ
 ## References
 
 [World Happiness Report](https://worldhappiness.report/)
+
+---
+
+*DSCP Final Project 2026 | National Taiwan Normal University*
